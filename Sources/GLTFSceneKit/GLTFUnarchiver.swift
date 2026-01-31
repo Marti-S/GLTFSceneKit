@@ -1584,8 +1584,7 @@ public class GLTFUnarchiver {
         self.skins[index] = skinner
          */
         guard let skinner = _skinner else {
-            // Don't throw error - just return nil and allow the mesh to load without skinning
-            print("[GLTFSceneKit] Warning: No bone weights found in mesh primitives. Loading mesh without skinning.")
+            // No bone weights - mesh will load without skinning (this is normal for static meshes)
             return nil
         }
 
